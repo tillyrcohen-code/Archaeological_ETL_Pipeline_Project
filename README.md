@@ -14,6 +14,10 @@ This project is an automated data pipeline built to clean, store, and map region
 3. **Database Storage & Querying:** Loads the cleaned dataset into a local SQLite database and runs SQL queries to aggregate find counts by historical period and material type.
 4. **Interactive Geospatial Mapping:** Plots the records onto an interactive Folium map (using Esri World Street Map tiles) featuring marker clustering, period-specific pin colours, hover tooltips, and HTML metadata popups. Exports the final output as a standalone file (`kent_archaeological_map.html`).
 
+| Hovering Over Artifact | Clicked On Artifact |
+| :---: | :---: |
+| ![Hovering over artifact](hover_over_artifact.png) | ![Clicked on artifact](clicked_on_artifact.png) |
+
 ## Tech Stack
 * **Python **
 * **Pandas & NumPy** (Data generation, cleaning, and transformation)
