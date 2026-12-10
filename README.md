@@ -1,7 +1,6 @@
 # Archaeology
 # Kent Heritage ETL Pipeline & Folium Map
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/tillyrcohen-code/python-fundamentals/blob/main/kent_heritage_spatial_pipeline.ipynb)
 
 ## Overview
 This project is an automated data pipeline built to clean, store, and map regional archaeological find records across Kent. Drawing on my background in Classical and Archaeological Studies at the University of Kent, the workflow models the types of inconsistent entries found in public heritage databases—such as missing coordinates, mixed text casing, and overlapping material labels—and prepares them for spatial analysis.
