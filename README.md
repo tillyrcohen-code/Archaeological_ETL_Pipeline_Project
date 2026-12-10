@@ -15,11 +15,11 @@ This project is an automated data pipeline built to clean, store, and map region
 4. **Interactive Geospatial Mapping:** Plots the records onto an interactive Folium map (using Esri World Street Map tiles) featuring marker clustering, period-specific pin colours, hover tooltips, and HTML metadata popups. Exports the final output as a standalone file (`kent_archaeological_map.html`).
 
 ## Tech Stack
-* **Python 3**
+* **Python **
 * **Pandas & NumPy** (Data generation, cleaning, and transformation)
 * **SQLite** (Relational storage and SQL aggregations)
 * **Folium** (Interactive web mapping and HTML popup rendering)
 
 ## How to Run
-* **In Browser:** Click the **Open in Colab** badge at the top of this page and run all cells (`Runtime` > `Run all`). Running the final cell will also automatically download `kent_archaeological_map.html` to your computer.
+* **In Browser:** Click the **Open in Colab** badge at the top of the prject page and run all cells (`Runtime` > `Run all`). Running the final cell will also automatically download `kent_archaeological_map.html` to your computer.
 * **Locally:** Clone the repository, ensure `pandas`, `numpy`, and `folium` are installed, and open `kent_heritage_spatial_pipeline.ipynb` in Jupyter Notebook or VS Code.
