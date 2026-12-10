@@ -29,5 +29,5 @@ This project is an automated data pipeline built to clean, store, and map region
 * **Folium** (Interactive web mapping and HTML popup rendering)
 
 ## How to Run
-* **In Browser:** Click the **Open in Colab** badge at the top of the prject page and run all cells (`Runtime` > `Run all`). Running the final cell will also automatically download `kent_archaeological_map.html` to your computer.
+* **In Browser:** Click the **Open in Colab** badge at the top of the project page and run all cells (`Runtime` > `Run all`). Running the final cell will also automatically download `kent_archaeological_map.html` to your computer.
 * **Locally:** Clone the repository, ensure `pandas`, `numpy`, and `folium` are installed, and open `kent_heritage_spatial_pipeline.ipynb` in Jupyter Notebook or VS Code.
