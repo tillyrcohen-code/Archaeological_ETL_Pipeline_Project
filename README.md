@@ -23,7 +23,7 @@ This project is an automated data pipeline built to clean, store, and map region
 | ![Hovering over artifact](hover_over_artifact.png) | ![Clicked on artifact](clicked_on_artifact.png) |
 
 ## Tech Stack
-* **Python **
+* **Python**
 * **Pandas & NumPy** (Data generation, cleaning, and transformation)
 * **SQLite** (Relational storage and SQL aggregations)
 * **Folium** (Interactive web mapping and HTML popup rendering)
