@@ -3,7 +3,7 @@
 
 
 ## Overview
-This project is an automated data pipeline built to clean, store, and map regional archaeological find records across Kent. Drawing on my background in Classical and Archaeological Studies at the University of Kent, the workflow models the types of inconsistent entries found in public heritage databases—such as missing coordinates, mixed text casing, and overlapping material labels—and prepares them for spatial analysis.
+This project is an automated data pipeline built to clean, store, and map regional archaeological find records across Kent. Drawing on my background in Classical and Archaeological Studies at the University of Kent, the workflow models the types of inconsistent entries found in public heritage databases, such as missing coordinates, mixed text casing, and overlapping material labels, and prepares them for spatial analysis.
 
 ## Pipeline Stages
 1. **Synthetic Data Generation:** Generates 100 simulated archaeological records (`KENT-PAS-0001` to `KENT-PAS-0100`) using NumPy and Pandas, intentionally introducing common data quality issues including null values, mixed casing, and fragmented material categories.
